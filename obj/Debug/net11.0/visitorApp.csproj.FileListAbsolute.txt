@@ -1,0 +1,16 @@
+C:\visitorApp\obj\Debug\net11.0\visitorApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\visitorApp\obj\Debug\net11.0\visitorApp.AssemblyInfoInputs.cache
+C:\visitorApp\obj\Debug\net11.0\visitorApp.AssemblyInfo.cs
+C:\visitorApp\obj\Debug\net11.0\visitorApp.csproj.CoreCompileInputs.cache
+C:\visitorApp\bin\Debug\net11.0\visitorApp.exe
+C:\visitorApp\bin\Debug\net11.0\visitorApp.deps.json
+C:\visitorApp\bin\Debug\net11.0\visitorApp.runtimeconfig.json
+C:\visitorApp\bin\Debug\net11.0\visitorApp.runtimeconfig.dev.json
+C:\visitorApp\bin\Debug\net11.0\visitorApp.dll
+C:\visitorApp\bin\Debug\net11.0\visitorApp.pdb
+C:\visitorApp\obj\Debug\net11.0\visitorApp.dll
+C:\visitorApp\obj\Debug\net11.0\refint\visitorApp.dll
+C:\visitorApp\obj\Debug\net11.0\visitorApp.pdb
+C:\visitorApp\obj\Debug\net11.0\visitorApp.genruntimeconfig.cache
+C:\visitorApp\obj\Debug\net11.0\ref\visitorApp.dll
+C:\visitorApp\obj\Debug\net11.0\visitorApp.csproj.Up2Date
